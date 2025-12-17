@@ -1,0 +1,17 @@
+server:
+  port: 8082
+
+
+spring:
+  spring:
+  cloud:
+    config:
+      enabled: false
+
+  application:
+    name: department-service
+
+management:
+  tracing:
+    sampling:
+      probability: 1.0
